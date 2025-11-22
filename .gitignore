@@ -1,0 +1,8 @@
+# Ignore node_modules in any folder
+**/node_modules
+
+# Ignore env files in any folder (Security!)
+**/.env
+
+# Ignore Mac system files
+.DS_Store
